@@ -37,5 +37,10 @@ No external dependencies or standard packages are required! Built strictly using
 1. **Prerequisites:** Python 3.x installed.
 2. **Clone the repository:**
    ```bash
-   git clone [https://github.com/your-username/battleship-cli.git](https://github.com/your-username/battleship-cli.git)
-   cd battleship-cli
+   git clone https://github.com/khalilierfan86-netizen/battleship-game.git
+   cd battleship-game
+   ```
+3. **Run the game:**
+   ```bash
+   python battleship_main.py
+   ```
